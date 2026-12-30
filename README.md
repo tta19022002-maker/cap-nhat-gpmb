@@ -1,5 +1,5 @@
 # Kho cập nhật
 
-Bản đang phát hành: 1.8.1, ngày 29/12/2026.
+Bản đang phát hành: 1.12.4, ngày 30/12/2026.
 
 Các file ở đây đã mã hoá và ký số, phần mềm tự tải về khi có bản mới. Không tải tay, không sửa file nào trong kho này.
